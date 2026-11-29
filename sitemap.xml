@@ -13,11 +13,11 @@
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/projects/</loc><lastmod>2026-07-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/drill/</loc><lastmod>2026-07-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/tableau/viz-drill/</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/</loc><lastmod>2026-08-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/set-up-a-sql-database/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/handle-large-datasets/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/git-for-analysts/</loc><lastmod>2026-07-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/sql-case-expression/</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/sql-case-expression/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/review-ai-generated-sql/</loc><lastmod>2026-08-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/sql-comments/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/sql-comment-on-table/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -89,7 +89,7 @@
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/vlookup-vs-xlookup/</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/excel-sumifs/</loc><lastmod>2026-08-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/sql-find-duplicates/</loc><lastmod>2026-08-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/sql-null/</loc><lastmod>2026-08-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/sql-null/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/powerbi-measures-vs-columns/</loc><lastmod>2026-08-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/pandas-groupby/</loc><lastmod>2026-08-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://michaelnocito.github.io/analyst-prep-kit/guides/correlation-vs-causation/</loc><lastmod>2026-08-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
